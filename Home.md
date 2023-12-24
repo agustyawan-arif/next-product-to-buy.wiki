@@ -1,8 +1,4 @@
-# Next Product to Buy
-
-This project focuses on predicting the next product a customer is likely to buy based on their purchase history using a neural network.
-
-## Introduction
+### Next Product to Buy
 
 Welcome to the Next Product to Buy project! This project leverages neural networks to predict the next product a customer is likely to purchase based on their historical buying patterns. By analyzing sequences of purchased products, the model learns patterns and dependencies, offering valuable insights into potential future purchases.
 
